@@ -52,7 +52,8 @@ The implementation uses the web technologies and dependencies included in the pr
 
 Explore The Motion:
 
-[Visit The Motion — Premium Editing Agency](https://share.google/ZzbBNEHs06KxGSvul)
+Visit The Motion — Premium Editing Agency 
+https://themotionorg.netlify.app/
 
 ## 👨‍💻 Developer
 
