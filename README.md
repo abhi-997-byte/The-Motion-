@@ -57,7 +57,7 @@ https://themotionorg.netlify.app/
 
 ## 👨‍💻 Developer
 
-Punit Behera
+~ Punit Behera
 
 Designed and developed as a creative web development project.
 
